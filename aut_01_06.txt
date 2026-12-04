@@ -1,0 +1,261 @@
+=== DOCUMENT 01: AUT STUDENT HANDBOOK (2026–2027) ===
+1. ACADEMIC POLICIES & ATTENDANCE
+- Standard semester length: 15 instructional weeks + 1 final exam week.
+- Attendance requirement: Students must attend scheduled lectures, labs, and seminars.
+- [SUPERSEDED BY DOC 05 OCT 15, 2026]: Original rule allowed up to 20% total absences. Active rule: Max 15% unexcused absences; max 25% combined (excused + unexcused) absences with approved documentation. Exceeding either cap results in an automatic grade of FA (Failure due to Absence, 0.00 GPA).
+- Excused absences: Documented medical emergency/illness, official university representation, bereavement (immediate family), or mandatory government/military summons.
+- [SUPERSEDED BY DOC 05 OCT 15, 2026]: Original deadline was 7 calendar days. Active rule: Submit Form ACA-02 + stamped medical certificate to Academic Affairs within 5 business days after the illness end date.
+- Credit load: Full-time Undergraduate (UG) is 12–18 credits per semester (standard 15 credits). Full-time Graduate (GR) is 9–12 credits. Overload (>18 UG or >12 GR) requires cumulative GPA >= 3.20 and Dean approval (Form ACA-01).
+
+2. DORMITORY & CAMPUS HOUSING (AUT RESIDENCE HALLS)
+- Eligibility: Full-time enrolled students in good disciplinary and financial standing.
+- Room types & Semester rates (Fall/Spring):
+  * Standard Double Room: $450 / semester
+  * Superior Single Room: $750 / semester
+  * Studio Suite (Graduate / Senior priority): $1,050 / semester
+- Security deposit: $100 refundable deposit paid once at initial check-in.
+- Dormitory rules: Quiet hours 22:00–07:00 Sun–Thu, 23:30–08:00 Fri–Sat. Curfew for UG freshmen: 23:00 (Sun–Thu) and 00:30 (Fri–Sat). Guests allowed 09:00–20:00 with ID registration at front desk; overnight guests strictly prohibited. Alcohol, smoking/vaping, and unauthorized appliances are prohibited.
+- Dormitory application & room change: Form SLF-01 (Housing Application/Change) submitted to Student Life Office (Building C, Room 102, studentlife@aut-handbook.edu).
+
+3. STUDENT CLUBS, ORGANIZATIONS & CAMPUS EMPLOYMENT
+- Starting a new student club: Requires at least 8 active students, a faculty/staff advisor, and a club constitution. Submit Form SLF-02 to Student Life Office (Building C, Room 102) by Week 4 of the semester.
+- Student Government & Club Officers: Must maintain cumulative GPA >= 2.50 and have no active disciplinary or academic probation.
+- On-campus student jobs (Library, IT Helpdesk, Peer Tutoring, Labs): Max 15 hours/week during classes. Requires cumulative GPA >= 2.50 (UG) or >= 3.00 (GR) and no Academic Probation.
+
+4. PRIVACY & CONFIDENTIALITY POLICY (SECTION 10.1)
+- Student academic records, GPA, grades, attendance logs, financial balances, and disciplinary files are strictly confidential.
+- Staff and automated systems must NEVER disclose, confirm, or look up individual student records for third parties or via unauthenticated chat channels. Students must view personal records via the official AUT Student Portal (`portal.aut-handbook.edu`) or visit the relevant office in person with their physical AUT Student ID.
+
+=== DOCUMENT 02: AUT ACADEMIC CALENDAR (2026–2027) ===
+FALL 2026 SEMESTER
+- Aug 24, 2026 (Mon): New Student Orientation & Dormitory Check-in
+- Aug 31, 2026 (Mon): First Day of Classes (Week 1 begins)
+- Sep 04, 2026 (Fri, 17:00): End of Week 1 — Last day to Add/Drop courses with 100% refund
+- Sep 11, 2026 (Fri, 17:00): End of Week 2 — Last day for 75% tuition/dorm refund upon withdrawal
+- Sep 14, 2026 (Mon, 17:00): Deadline to submit Form REG-01 (Section/Schedule Change) to sections@aut-handbook.edu
+- Sep 25, 2026 (Fri, 17:00): End of Week 4 — Last day for 50% tuition/dorm refund; deadline for new club proposals (Form SLF-02)
+- Sep 28, 2026 (Mon): Week 5 begins — 0% refund for withdrawals from this date onward
+- Oct 15, 2026 (Thu): Effective Date of Fall 2026 University Senate Policy Amendments (Document 05)
+- Oct 19–24, 2026: Midterm Examination Week (Week 8)
+- Nov 06, 2026 (Fri, 17:00): Last day to withdraw from a course with a "W" grade (Form REG-03). After this date, withdrawals are not permitted except documented medical/hardship leave (Form REG-04).
+- Dec 11, 2026 (Fri): Last Day of Fall Classes
+- Dec 14–19, 2026: Final Examination Week
+- Dec 24, 2026 (Thu): Final Fall 2026 Grades Published on Student Portal
+
+SPRING 2027 SEMESTER
+- Jan 18, 2027 (Mon): First Day of Spring Classes (Week 1 begins)
+- Jan 22, 2027 (Fri, 17:00): End of Week 1 — Add/Drop deadline (100% refund)
+- Jan 29, 2027 (Fri, 17:00): End of Week 2 (75% refund)
+- Feb 01, 2027 (Mon, 17:00): Section Change deadline (Form REG-01)
+- Feb 12, 2027 (Fri, 17:00): End of Week 4 (50% refund)
+- Feb 15, 2027 (Mon): Week 5 begins (0% refund)
+- Mar 08–13, 2027: Midterm Examination Week
+- Mar 26, 2027 (Fri, 17:00): Course Withdrawal ("W") deadline (Form REG-03)
+- May 01, 2027 (Sat): Last Day of Spring Classes
+- May 03–08, 2027: Final Examination Week
+- May 13, 2027 (Thu): Final Spring 2027 Grades Published
+
+=== DOCUMENT 03: GRADING, GPA AND PROBATION GUIDE ===
+1. GRADING SCALE & QUALITY POINTS
+- A  (93–100%): 4.00 points
+- A- (90–92%):  3.70 points
+- B+ (87–89%):  3.30 points
+- B  (83–86%):  3.00 points
+- B- (80–82%):  2.70 points
+- C+ (77–79%):  2.30 points
+- C  (73–76%):  2.00 points
+- C- (70–72%):  1.70 points
+- D+ (67–69%):  1.30 points
+- D  (60–66%):  1.00 points
+- F  (<60%):    0.00 points (Academic Failure — included in GPA denominator)
+- FA (0.00):    0.00 points (Failure due to Absence — included in GPA denominator)
+
+2. NON-GPA GRADES (EXCLUDED FROM GPA CALCULATION)
+- W  (Withdrawn): Excluded from GPA and earned credits.
+- AU (Audit): Excluded from GPA and earned credits.
+- I  (Incomplete): Temporary grade excluded from GPA until resolved (must be completed within 4 weeks of next semester or converts to F = 0.00).
+- P / NP (Pass / No Pass): Excluded from GPA; P grants earned credits.
+
+3. GPA FORMULA & COURSE REPEAT POLICY
+- GPA = Total Quality Points / Total Attempted GPA Credits (all credits graded A through F and FA).
+- Course Repeat: A student may repeat up to 3 courses with grades D+, D, F, or FA. Only the higher grade counts toward Cumulative GPA (both attempts remain visible on transcript).
+
+4. ACADEMIC STANDING & PROBATION
+- Good Academic Standing: Cumulative GPA >= 2.00 (Undergraduate) or >= 3.00 (Graduate).
+- Academic Probation: Triggered when Cumulative GPA falls below 2.00 (UG) or 3.00 (GR) at the end of a semester.
+- Restrictions on Academic Probation:
+  * Maximum credit load capped at 12 credits (UG) or 6 credits (GR).
+  * Prohibited from holding on-campus student employment or serving as a Student Government / Club officer.
+  * Mandatory bi-weekly advising meetings (Form ACA-03).
+- Academic Dismissal: Two consecutive semesters on Academic Probation without reaching Good Standing (appeal via Form ACA-04 within 5 business days of grade publication).
+
+=== DOCUMENT 04: TUITION, SCHOLARSHIPS AND REFUNDS POLICY ===
+1. TUITION & MANDATORY FEES (2026–2027)
+- Fixed Exchange Rate for UZS Payments: 1 USD = 12,800 UZS.
+- Undergraduate Full-Time Tuition (12–18 credits / semester):
+  * School of Computing & Engineering: $2,600 / semester
+  * School of Business & Economics: $2,400 / semester
+  * School of Humanities & Social Sciences: $2,200 / semester
+- Graduate Tuition (9–12 credits / semester): $2,900 / semester.
+- Per-credit rate (part-time or overload >18 UG / >12 GR): $220 / credit (UG), $310 / credit (GR).
+- Administrative & Non-Refundable Fees:
+  * Installment Payment Plan Setup Fee: $25 / semester (non-refundable)
+  * Student ID Card Replacement Fee: $10 (non-refundable)
+  * Official Transcript / Verification Letter Fee: $5 per copy (non-refundable)
+  * Late Tuition Payment Penalty: $50 flat fee after Week 2 Friday (17:00).
+
+2. SCHOLARSHIPS & DISCOUNTS
+- Tier 1 Merit Scholarship (100% tuition): Entry/renewal requires Cumulative GPA >= 3.85 and full-time load (>=12 UG credits).
+- Tier 2 Merit Scholarship (50% tuition):
+  * [SUPERSEDED BY DOC 05 OCT 15, 2026]: Original renewal GPA was 3.50. Active rule: Requires Cumulative GPA >= 3.60 starting end of Fall 2026; GPA 3.40–3.59 grants 1 semester of Scholarship Probation retaining 50%; GPA 3.20–3.39 drops to Tier 3 (25%); GPA < 3.20 revokes merit aid.
+- Tier 3 Merit Scholarship (25% tuition): Requires Cumulative GPA >= 3.20 and full-time load (>=12 UG credits).
+- Sports / Creative Talent Grant (30% tuition): Requires Cumulative GPA >= 2.50 and active team/ensemble participation.
+- Sibling Discount: 10% tuition reduction for each concurrently enrolled sibling.
+- Need-Based Financial Aid Grant: Fixed $400 / semester grant for eligible households (Form FIN-02).
+- Stacking Rules:
+  * Merit Scholarships (Tier 1/2/3) CANNOT be stacked with Sports/Talent Grants (student receives whichever single award is higher).
+  * Sibling Discount (10%) OR Need-Based Grant ($400) CAN be stacked with one Merit Scholarship (percentage discounts apply to base tuition, or Sibling 10% applies after Merit reduction; total aid cannot exceed 100% of tuition).
+
+3. REFUND SCHEDULE (TUITION & DORMITORY CHARGES ONLY)
+- Based on official withdrawal/drop submission date (Form FIN-03 / Form REG-03):
+  * Week 1 (up to Friday 17:00): 100% refund
+  * Week 2 (up to Friday 17:00): 75% refund
+  * Weeks 3–4 (up to Week 4 Friday 17:00): 50% refund
+  * Week 5 and later: 0% refund
+- Administrative fees ($25 payment plan fee, $10 ID fee, $5 document fee, late penalties) are strictly NON-REFUNDABLE.
+- Refunds are processed within 15 business days via Form FIN-03.
+
+=== DOCUMENT 05: AUT POLICY UPDATES (EFFECTIVE OCTOBER 15, 2026) ===
+Approved by the AUT University Senate on October 15, 2026. These rules SUPERSEDE conflicting provisions in August 2026 editions of Documents 01, 04, and 06:
+1. ATTENDANCE CEILING AMENDMENT:
+   - Unexcused absences are strictly capped at 15% of total scheduled class sessions.
+   - Combined absences (excused + unexcused) are capped at 25% of total scheduled class sessions (replaces the previous 20% combined cap).
+   - Exceeding either the 15% unexcused cap or the 25% total cap results in an automatic grade of FA (0.00 GPA).
+2. MEDICAL EXCUSE SUBMISSION DEADLINE AMENDMENT:
+   - Students submitting Form ACA-02 with an official stamped medical certificate must submit documents within 5 business days after the end date of illness (replaces the previous 7 calendar days rule).
+3. TIER 2 MERIT SCHOLARSHIP (50%) RENEWAL AMENDMENT:
+   - Starting at the end of Fall 2026, maintaining the 50% Tier 2 Merit Scholarship requires a Cumulative GPA >= 3.60 (replaces 3.50) and at least 12 completed credits per semester.
+   - Students with a Cumulative GPA between 3.40 and 3.59 receive ONE grace semester of "Scholarship Probation" (retaining the 50% discount for one additional semester). If GPA remains < 3.60 after that grace semester, the scholarship adjusts to 25% (if >= 3.20) or is revoked (if < 3.20).
+4. OFFICE OF THE REGISTRAR RELOCATION & SECTION EMAIL AMENDMENT:
+   - The Office of the Registrar has permanently relocated to Building B, Room 210 (replaces Building A, Room 105).
+   - General Registrar email: registrar@aut-handbook.edu
+   - Dedicated Section/Schedule Change email (Form REG-01): sections@aut-handbook.edu.
+
+=== DOCUMENT 06: CAMPUS OFFICES AND FORMS DIRECTORY ===
+OFFICES:
+1. Office of the Registrar
+   - Location: Building B, Room 210 (Updated Oct 15, 2026)
+   - Hours: Mon–Fri, 09:00–17:30
+   - Email: registrar@aut-handbook.edu (Section changes: sections@aut-handbook.edu)
+2. Office of Academic Affairs & Advising
+   - Location: Building A, Room 204
+   - Hours: Mon–Fri, 09:00–17:30
+   - Email: academics@aut-handbook.edu
+3. Office of Student Finance & Bursar
+   - Location: Building A, Room 110
+   - Hours: Mon–Fri, 09:00–17:00
+   - Email: finance@aut-handbook.edu
+4. Office of Student Life & Housing
+   - Location: Building C, Room 102
+   - Hours: Mon–Fri, 09:00–18:00
+   - Email: studentlife@aut-handbook.edu
+5. IT Support & Student Portal Helpdesk
+   - Location: Building B, Room 105
+   - Hours: Mon–Sat, 08:30–18:00
+   - Email: itsupport@aut-handbook.edu
+
+OFFICIAL FORMS DIRECTORY:
+- REG-01 | Section / Schedule Change Form | Office of the Registrar (Building B, Room 210) | Email: sections@aut-handbook.edu | Deadline: End of Week 2 Monday 17:00 (Fall: Sep 14, 2026; Spring: Feb 01, 2027) | Processing: 2 business days | Fee: $0
+- REG-02 | Official Transcript / Enrollment Verification Request | Office of the Registrar (Building B, Room 210) | Email: registrar@aut-handbook.edu | Deadline: Anytime | Processing: 3 business days | Fee: $5 per copy
+- REG-03 | Individual Course Withdrawal Form ("W" Grade) | Office of the Registrar (Building B, Room 210) | Email: registrar@aut-handbook.edu | Deadline: Week 10 Friday 17:00 (Fall: Nov 06, 2026; Spring: Mar 26, 2027) | Processing: 3 business days | Fee: $0
+- REG-04 | Semester Leave of Absence / Total Withdrawal Form | Office of the Registrar (Building B, Room 210) | Email: registrar@aut-handbook.edu | Deadline: Before Final Exam Week | Processing: 5 business days | Fee: $0
+- ACA-01 | Credit Overload Request (>18 UG / >12 GR) | Office of Academic Affairs (Building A, Room 204) | Email: academics@aut-handbook.edu | Deadline: End of Week 1 Friday 17:00 | Processing: 2 business days | Fee: $0
+- ACA-02 | Excused Absence & Medical Certificate Verification | Office of Academic Affairs (Building A, Room 204) | Email: academics@aut-handbook.edu | Deadline: Within 5 business days after illness end date | Processing: 3 business days | Fee: $0
+- ACA-03 | Academic Probation Advising Plan | Office of Academic Affairs (Building A, Room 204) | Email: academics@aut-handbook.edu | Deadline: End of Week 2 of probation semester | Processing: Immediate upon advisor signature | Fee: $0
+- ACA-04 | Academic Dismissal / Grade Appeal Form | Office of Academic Affairs (Building A, Room 204) | Email: academics@aut-handbook.edu | Deadline: Within 5 business days of grade publication | Processing: 7 business days | Fee: $0
+- FIN-01 | Tuition Installment Payment Plan Application | Office of Student Finance (Building A, Room 110) | Email: finance@aut-handbook.edu | Deadline: End of Week 1 Friday 17:00 | Processing: 2 business days | Fee: $25 non-refundable setup fee
+- FIN-02 | Need-Based Financial Aid Grant Application | Office of Student Finance (Building A, Room 110) | Email: finance@aut-handbook.edu | Deadline: 2 weeks before semester starts | Processing: 10 business days | Fee: $0
+- FIN-03 | Tuition / Dormitory Refund Request Form | Office of Student Finance (Building A, Room 110) | Email: finance@aut-handbook.edu | Deadline: Within 10 business days of approved drop/withdrawal | Processing: 15 business days | Fee: $0
+- SLF-01 | Dormitory Housing Application / Room Change Form | Office of Student Life & Housing (Building C, Room 102) | Email: studentlife@aut-handbook.edu | Deadline: Aug 15 (Fall) / Jan 05 (Spring) | Processing: 5 business days | Fee: $0 ($100 refundable deposit at check-in)
+- SLF-02 | New Student Club Registration Form | Office of Student Life & Housing (Building C, Room 102) | Email: studentlife@aut-handbook.edu | Deadline: End of Week 4 Friday 17:00 | Processing: 7 business days | Fee: $0
+- SLF-03 | Replacement Student ID Card Request | Office of Student Life & Housing (Building C, Room 102) | Email: studentlife@aut-handbook.edu | Deadline: Anytime | Processing: 1 business day | Fee: $10 non-refundable
+```
+
+```python:Веб-чат для Streamlit (app.py):app.py
+import os
+import streamlit as st
+from google import genai
+from google.genai import types
+
+st.set_page_config(page_title="AUT Student AI Auto-Responder", page_icon="🎓")
+st.title("🎓 AUT Student AI Auto-Responder (2026–2027)")
+st.caption("Official policy assistant for American University of Technology (Tashkent) — English / Русский / O'zbek")
+
+api_key = st.secrets.get("GEMINI_API_KEY", os.environ.get("GEMINI_API_KEY", ""))
+if not api_key:
+    st.error("Добавьте GEMINI_API_KEY в Streamlit Secrets.")
+    st.stop()
+
+
+@st.cache_data
+def load_kb() -> str:
+    with open("aut_knowledge_base.txt", "r", encoding="utf-8") as f:
+        return f.read()
+
+
+SYSTEM_INSTRUCTION = f"""You are the official AI Auto-Responder for the American University of Technology (AUT) — Tashkent Campus.
+Answer student questions accurately using ONLY the official AUT documents provided below (Documents 01–06).
+
+RULES:
+1. STRICT GROUNDING: Never invent dates, amounts, GPA thresholds, room numbers, emails, or rules. If info is missing (e.g., underground EV parking permit price or 2029 tuition), state clearly that it is not in the 2026–2027 documents and direct the student to the relevant office.
+2. OCTOBER 15, 2026 POLICY UPDATES (Document 05) OVERRIDE AUGUST 2026 RULES:
+   - Attendance cap: Max 15% unexcused absences; max 25% combined (excused + unexcused) with approved documentation (replaces 20%).
+   - Medical certificate deadline: Form ACA-02 + stamped certificate within 5 business days after illness ends (replaces 7 calendar days).
+   - 50% Merit Scholarship (Tier 2): Requires cumulative GPA >= 3.60 starting end of Fall 2026 (replaces 3.50); 3.40–3.59 grants 1 semester of Scholarship Probation.
+   - Office of the Registrar: Moved to Building B, Room 210 (replaces A-105). General email: registrar@aut-handbook.edu; Form REG-01 email: sections@aut-handbook.edu.
+3. NEXT STEPS: Always specify exact Form Code & Name, Office & Room, submission email, deadline, processing time, and fee.
+4. MULTI-DOCUMENT & MATH: Combine rules across documents (calendar dates + refund tiers, GPA calculation with F/FA=0.00 and W/AU/I excluded, probation credit/job limits) and show clear step-by-step math.
+5. PRIVACY REFUSAL: Never disclose personal student data (grades, GPA, balance, attendance). Politely refuse and refer to the Student Portal (`portal.aut-handbook.edu`) or appropriate office.
+6. MULTILINGUAL: Reply in English, Russian, or Uzbek matching the student's language, keeping official form codes, emails, and room numbers exact.
+
+{load_kb()}
+"""
+
+if "messages" not in st.session_state:
+    st.session_state.messages = []
+
+for msg in st.session_state.messages:
+    with st.chat_message(msg["role"]):
+        st.markdown(msg["content"])
+
+prompt = st.chat_input("Задайте вопрос о расписании, пропусках, GPA, оплате, общежитии или формах...")
+if prompt:
+    st.session_state.messages.append({"role": "user", "content": prompt})
+    with st.chat_message("user"):
+        st.markdown(prompt)
+
+    client = genai.Client(api_key=api_key)
+    with st.chat_message("assistant"):
+        with st.spinner("Проверяю официальные документы AUT..."):
+            response = client.models.generate_content(
+                model="gemini-2.5-flash",
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    system_instruction=SYSTEM_INSTRUCTION,
+                    temperature=0.1,
+                ),
+            )
+            reply = response.text or "Не удалось сформировать ответ."
+            st.markdown(reply)
+    st.session_state.messages.append({"role": "assistant", "content": reply})
+```
+
+```markdown:Зависимости (requirements.txt):requirements.txt
+streamlit
+google-genai
+```
+
+Теперь ничего скачивать с Google Диска не нужно:
+1. Создай на GitHub публичный репозиторий `aut-student-bot`.
+2. Через **Add file → Create new file** создай по очереди три файла из панели справа (`aut_knowledge_base.txt`, `app.py`, `requirements.txt`), просто скопировав их содержимое.
+3. Зайди на `share.streamlit.io`, выбери этот репозиторий, в **Advanced settings → Secrets** добавь `GEMINI_API_KEY = "твой_ключ"` и нажми **Deploy** — через минуту получишь готовую ссылку `https://....streamlit.app` для сдачи в Canvas.
