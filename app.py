@@ -86,7 +86,7 @@ if prompt:
     with st.chat_message("assistant"):
         with st.spinner("Checking AUT policy documents..."):
             response = client.models.generate_content(
-                model="gemini-flash-latest",
+               model="gemini-3.5-flash-lite",
                 contents=prompt,
                 config=types.GenerateContentConfig(
                     system_instruction=SYSTEM_INSTRUCTION,
