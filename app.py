@@ -1,4 +1,3 @@
-Python
 import glob
 import os
 import streamlit as st
